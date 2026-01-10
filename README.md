@@ -41,34 +41,10 @@ Follow these steps to get a local copy of the project up and running:
 4.  **Open in Browser**
     Visit `http://localhost:5173` (or the URL shown in your terminal) to view the application.
 
-## How To Deploy
-
-This project can be easily deployed to static hosting platforms like Vercel, Netlify, or GitHub Pages.
-
-### Building for Production
+## Building for Production
 
 To create a production-ready build:
 
 ```bash
 npm run build
 ```
-
-This will generate a `dist` folder containing the compiled assets.
-
-### Deploying to Vercel (Recommended)
-
-1.  Push your code to a GitHub repository.
-2.  Go to [Vercel](https://vercel.com/) and sign up/log in.
-3.  Click **Add New Project** and select your repository.
-4.  Vercel will automatically detect the Vite settings.
-5.  Click **Deploy**.
-
-### Deploying to Netlify
-
-1.  Push your code to a GitHub repository.
-2.  Go to [Netlify](https://www.netlify.com/) and sign in.
-3.  Click **Add new site** > **Import an existing project**.
-4.  Select your repository.
-5.  **Build command**: `npm run build`
-6.  **Publish directory**: `dist`
-7.  Click **Deploy site**.
