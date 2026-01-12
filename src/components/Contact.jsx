@@ -30,7 +30,7 @@ const Contact = () => {
                             <a href="https://www.instagram.com/falifabulous/" className="text-white font-bold hover:text-neo-yellow transition-colors flex items-center gap-2">
                                 <i className="bi bi-instagram"></i> Instagram
                             </a>
-                            <a href="https://medium.com" className="text-white font-bold hover:text-neo-yellow transition-colors flex items-center gap-2">
+                            <a href="https://medium.com/@falifabulous" className="text-white font-bold hover:text-neo-yellow transition-colors flex items-center gap-2">
                                 <i className="bi bi-medium"></i> Medium
                             </a>
                         </div>
