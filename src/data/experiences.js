@@ -85,7 +85,7 @@ export const experiencesData = [
         company: "PT. IGOID Bisnis Global",
         role: "Software Engineer",
         period: "Jan 2020 - Jun 2020",
-        description: "Developed a React Native mobile app and a React.js website for MSMEs at Batam Night Market, performing manual testing to validate functionality and reliability. Maintained and improved a travel website using Laravel to promote tourist destinations across Indonesia and developed a booking system using Java Spring Boot, utilizing GitLab for collaborative development",
+        description: "Developed a React Native mobile app and a React.js website for MSMEs at Batam Night Market, performing manual testing to validate functionality and reliability. Utilized GitLab for collaborative development",
         type: "work",
         color: "neo-green"
     },

@@ -1,0 +1,110 @@
+<svg width="1584" height="396" viewBox="0 0 1584 396" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Geist+Mono:wght@700&amp;display=swap');
+      .text-title {
+        font-family: 'Geist Mono', monospace;
+        font-weight: 700;
+        fill: #FFFFFF;
+        font-size: 64px; 
+        text-anchor: end;
+        dominant-baseline: text-before-edge;
+        letter-spacing: -2px;
+      }
+      .text-subtitle {
+        font-family: 'Geist Mono', monospace;
+        font-weight: 700;
+        fill: #FFFFFF;
+        font-size: 80px; 
+        text-anchor: end;
+        dominant-baseline: text-before-edge;
+        letter-spacing: -3px;
+      }
+      .glass {
+        fill: rgba(255, 255, 255, 0.05);
+        stroke: rgba(255, 255, 255, 0.1);
+        stroke-width: 2;
+      }
+      .grid-line {
+        stroke: rgba(255, 255, 255, 0.1);
+        stroke-width: 1;
+        stroke-dasharray: 4 4;
+      }
+    </style>
+    <pattern id="dot-pattern" x="0" y="0" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1.5" fill="rgba(82, 82, 91, 0.3)" />
+    </pattern>
+  </defs>
+
+  <!-- Background Color -->
+  <rect width="100%" height="100%" fill="#09090b" />
+
+  <!-- Background Pattern -->
+  <rect width="100%" height="100%" fill="url(#dot-pattern)" />
+
+  <!-- Layout Grid Lines (Visual Structure) -->
+  <!-- Central alignment line for shapes at x=200 -->
+  <line x1="200" y1="40" x2="200" y2="356" class="grid-line" />
+  <!-- Horizontal separators -->
+  <line x1="120" y1="134" x2="280" y2="134" class="grid-line" />
+  <line x1="120" y1="266" x2="280" y2="266" class="grid-line" />
+
+  <!-- Left Side: Strictly Aligned Shapes (Center Axis: x=200) -->
+  
+  <!-- Group 1: Top - Neo-Cyan Square Block -->
+  <!-- Center x=200. Width=80. x_start = 160 -->
+  <!-- Shadow (Offset +10, +10) -->
+  <rect x="170" y="60" width="80" height="80" fill="#000" opacity="0.5" />
+  <!-- Main -->
+  <rect x="160" y="50" width="80" height="80" fill="#06b6d4" stroke="white" stroke-width="2" />
+  
+  <!-- Group 2: Center - Neo-Pink Circle -->
+  <!-- Center x=200. Radius=40. -->
+  <!-- Shadow -->
+  <circle cx="210" cy="210" r="40" fill="#000" opacity="0.5" />
+  <!-- Main -->
+  <circle cx="200" cy="200" r="40" fill="#f472b6" stroke="white" stroke-width="2" />
+
+  <!-- Group 3: Bottom - Neo-Yellow Triangle -->
+  <!-- Center x=200. -->
+  <!-- Points: Top(200, 350) - wait, let's point it UP to alternate shapes? No, user liked previous but wanted alignment. 
+       Previous was pointing down (base at top). 
+       Let's use Base at Y=280 approx, Tip at Y=350. 
+       Points: Left(150, 280), Right(250, 280), Tip(200, 350).
+       Shadow offset +10, +10.
+  -->
+  <!-- Shadow -->
+  <polygon points="210,360 260,290 160,290" fill="#000" opacity="0.5" />
+  <!-- Main -->
+  <polygon points="200,350 250,280 150,280" fill="#eab308" stroke="white" stroke-width="2" />
+
+  <!-- Decorative Menu Bars (Aligned to grid) -->
+  <rect x="50" y="50" width="60" height="8" fill="#22c55e" />
+  <rect x="50" y="65" width="40" height="8" fill="#22c55e" />
+  <rect x="50" y="80" width="20" height="8" fill="#22c55e" />
+
+
+  <!-- Right Side: Text Area -->
+  
+  <!-- Glass Container -->
+  <rect x="450" y="50" width="1084" height="296" rx="16" class="glass" />
+
+  <!-- Title: Passionate -->
+  <text x="1480" y="100" class="text-title">
+    Passionate
+  </text>
+  <!-- Decoration Line for Title -->
+  <rect x="1110" y="170" width="370" height="8" fill="#f472b6" />
+
+  <!-- Subtitle: AI & Software Engineer -->
+  <text x="1480" y="190" class="text-subtitle">
+    AI &amp; Software Engineer
+  </text>
+  <!-- Decoration Line for Subtitle -->
+  <rect x="480" y="280" width="1000" height="8" fill="#06b6d4" />
+
+  <!-- Corner accent on Glass Card -->
+  <rect x="450" y="50" width="20" height="20" fill="#22c55e" />
+  <rect x="1514" y="326" width="20" height="20" fill="#eab308" />
+
+</svg>
