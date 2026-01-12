@@ -57,6 +57,13 @@ const AchievementDetail = () => {
                         )}
                     </div>
 
+                    {/* Secondary Image Area (Event Photo) */}
+                    {item.secondaryImage && (
+                        <div className={`w-full h-80 bg-zinc-900 border-4 ${styles.border} ${styles.shadow} flex items-center justify-center mb-10 overflow-hidden`}>
+                            <img src={item.secondaryImage} alt={`${item.title} Event`} className="w-full h-full object-cover" />
+                        </div>
+                    )}
+
                     {/* Description */}
                     <article className="prose prose-invert prose-lg max-w-none font-mono">
                         <p className="text-white text-lg leading-relaxed whitespace-pre-line">

@@ -9,8 +9,8 @@ const Home = () => {
         <main>
             <Hero />
             <Experiences />
-            <Projects limit={3} />
             <Achievements limit={3} />
+            <Projects limit={3} />
             <Contact />
         </main>
     );

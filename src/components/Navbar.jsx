@@ -18,8 +18,8 @@ const Navbar = () => {
     const navLinks = [
         { name: 'ABOUT', path: '/' }, // Redirect to home for About (Hero section)
         { name: 'EXPERIENCES', path: '/experiences' },
-        { name: 'PROJECTS', path: '/projects' },
         { name: 'ACHIEVEMENTS', path: '/achievements' },
+        { name: 'PROJECTS', path: '/projects' },
         { name: 'BLOG', path: 'https://medium.com/@falifabulous', isExternal: true },
         // { name: 'CONNECT', path: '#contact' }, // Special handling for anchor
     ];
